@@ -1,0 +1,12 @@
+# Functions found by Ghidra in: vuln_with_labels
+# Format:  address | name | body_size_bytes | is_thunk
+# Total:   12
+#
+0x100000460 | _safe_print | 88 | normal
+0x1000004b8 | _process_input | 16 | normal
+0x100000544 | FUN_100000544 | 12 | normal
+0x100000550 | entry | 100 | normal
+0x1000005b4 | _fputs | 12 | thunk
+0x1000005c0 | _fputc | 12 | thunk
+0x1000005cc | ___strcpy_chk | 12 | thunk
+0x1000005d8 | _printf | 12 | thunk

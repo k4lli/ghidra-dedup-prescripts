@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python venv
+venv/
+
+# Ghidra project files (large, auto-generated)
+ghidra_projects/
+
+# Compiled .so variants and archives
+bin/*.so
+bin/*.so.zip
+bin/*.zip
+
+# JVM crash logs
+hs_err_pid*.log
